@@ -1,0 +1,12 @@
+# Netlify: build the Vite app and send every route to index.html (React Router handles it)
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
